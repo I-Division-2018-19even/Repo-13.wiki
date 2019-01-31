@@ -33,7 +33,10 @@ We have decided to make rangoli drawing machine.Rangoli is an art in which granu
 *  wooden planks
     
 
-
+|Sl.No.|Components parts used mechanical|Components parts used electrial|Mechanisms/working|Links|
+|---|---|-----|-----|-----|
+|1|Motors|gears|folding|1|
+|2|hgvhv|jhbhv|vhvygkj|2|
 
 
 
