@@ -7,6 +7,20 @@ We have decided to make rangoli drawing machine.Rangoli is an art in which granu
 ## EXISTING SOLUTION
 
 1. Drawing rangoli using stencils
+   These stencils are patterns or designs of rangoli shaped in such a way that all you need to do is put the stencil on 
+   the ground, where you want your rangoli to be done and just put the colour over over the stencil. These are hollow dots 
+   on the stencil which fall down and take the shape of design and rest of the colour remains accumulated on the stencil.
+
+
+2. Rangoli making robot
+   This is the robot which makes rangoli on giving input as code through arduino. This is the robot which is able to move 
+   according to given shapes.The powder dropping device is controlled by the servo motor. 
+ 
+3. Drawing machine
+   This is the machine that used to draw any design.This machine moves in x and y direction simultaneously on giving 
+   input.
+   
+  
    
 
 ## List of components and subcomponents
@@ -17,6 +31,18 @@ We have decided to make rangoli drawing machine.Rangoli is an art in which granu
 *  Stepper motor
 *  pulley
 *  wooden planks
+    
+
+
+
+
+
+
+
+
+
+
+
 
 ### OBSERVATION
  * This device is not usually found in local market.
@@ -24,8 +50,29 @@ We have decided to make rangoli drawing machine.Rangoli is an art in which granu
  * Nowadays very few people decorate or design in the house with rangoli because of scarcity of time.
  * This device can reduce time of people.
 
+## COST ESTIMATION
+ 
+   |S.NO | COMPONENT | COST(RS)|
 
 
+
+
+
+
+REFERENCES
+  
+1. Web page;
+   Title of webpage; drawing rangoli using stencils
+   Link;[rangoli drawing using stencils](https://stylesatlife.com/articles/best-stencil-rangoli-designs/)
+
+
+
+
+
+
+
+
+  
 
 
 
