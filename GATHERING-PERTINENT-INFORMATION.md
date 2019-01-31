@@ -6,7 +6,8 @@ We have decided to make rangoli drawing machine.Rangoli is an art in which granu
 
 ## EXISTING SOLUTION
 
-1. 
+1. Drawing rangoli using stencils
+   
 
 ## List of components and subcomponents
 *  Metal rods
