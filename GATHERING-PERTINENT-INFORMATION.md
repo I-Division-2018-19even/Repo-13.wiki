@@ -15,6 +15,7 @@ We have decided to make rangoli drawing machine.Rangoli is an art in which granu
    These stencils are patterns or designs of rangoli shaped in such a way that all you need to do is put the stencil on 
    the ground, where you want your rangoli to be done and just put the colour over over the stencil. These are hollow dots 
    on the stencil which fall down and take the shape of design and rest of the colour remains accumulated on the stencil.
+  
 
 2. Rangoli making robot
    This is the robot which makes rangoli on giving input as code through arduino. This is the robot which is able to move 
