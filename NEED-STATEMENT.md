@@ -1,0 +1,1 @@
+A boy in an upcoming rangoli competition wants to show his talent of creating rangoli with a robot.
