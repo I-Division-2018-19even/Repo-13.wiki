@@ -82,19 +82,17 @@ We have decided to make rangoli drawing machine.Rangoli is an art in which granu
 
 REFERENCES
   
-1. Web page;
-   Title of webpage; drawing rangoli using stencils
-   Link;[rangoli drawing using stencils](https://stylesatlife.com/articles/best-stencil-rangoli-designs/)
+1. drawing rangoli using stencils -
+    Link; [rangoli drawing using stencils](https://stylesatlife.com/articles/best-stencil-rangoli-designs/)
 
-2. rangoli making robot;
-   Link;[rangoli making robot](http://1.bp.blogspot.com/-wSH5-uQlTjw/VUNBHvhJ2II/AAAAAAAAAE0/QIFdUu6nK5g/s1600/20150501_141455.jpg)
+2. rangoli making robot -
+    Link; [rangoli making robot](http://1.bp.blogspot.com/-wSH5-uQlTjw/VUNBHvhJ2II/AAAAAAAAAE0/QIFdUu6nK5g/s1600/20150501_141455.jpg)
 
-3. writing machine;
-   Link;[writing machine](https://www.youtube.com/watch?v=atkGcfnsK3A&feature=youtu.be)  
+3. writing machine -
+    Link; [writing machine](https://www.youtube.com/watch?v=atkGcfnsK3A&feature=youtu.be)  
 
-4. rangoli drawing pen;
-   
-   Link;[rangoli drawing pen](https://www.youtube.com/watch?v=EsTi9avyptQ)
+4. rangoli drawing pen -
+    Link; [rangoli drawing pen](https://www.youtube.com/watch?v=EsTi9avyptQ)
 
 
   
