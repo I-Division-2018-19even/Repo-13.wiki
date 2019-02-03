@@ -60,3 +60,34 @@
 
 
 
+
+
+  As per opinion of client and survey that we made problem definition is formulated as follows:
+ 
+
+ ## Problem Definition version 1.1
+  
+  **Design a rangoli Drawing machine that keep working for long time.The boy in an upcoming Rangoli competition wants to 
+    show his talent of creating Rangoli with robot.It should be safe and affordable and user freindly.
+  
+ ### 1.3 Identify Constraints
+  
+   1. Robot should be dimension of 2 feet -2 feet.
+   2. The cost must be within 4,000/-
+   3. It should not weight more ,as it should be portable.
+
+## Problem definition version 1.2
+ 
+ ### Design a rangoli drawing machine that keep for long time.The machine should be automatic and typically works as an 
+  robot.The robot dimension should be 2feet -2 feet.The cost of making should not cross Rs 4,000/-.The weight of robot 
+  should be less,as it should be portable.
+ 
+ ### 1.4 Establish function
+ 
+  1. The machine should move automatically
+  2. It should design anything
+  
+  
+
+
+
