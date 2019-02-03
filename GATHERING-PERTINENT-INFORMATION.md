@@ -22,6 +22,8 @@ We have decided to make rangoli drawing machine.Rangoli is an art in which granu
 2. ### Rangoli making robot
    This is the robot which makes rangoli on giving input as code through arduino. This is the robot which is able to move 
    according to given shapes.The powder dropping device is controlled by the servo motor. 
+  
+   ![figure 2](http://1.bp.blogspot.com/-wSH5-uQlTjw/VUNBHvhJ2II/AAAAAAAAAE0/QIFdUu6nK5g/s1600/20150501_141455.jpg)
  
 3. ### Drawing machine
    This is the machine that used to draw any design.This machine moves in x and y direction simultaneously on giving 
