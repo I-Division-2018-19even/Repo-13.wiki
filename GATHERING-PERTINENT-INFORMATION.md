@@ -1,7 +1,3 @@
-# NEED STATEMENT
-## Rangoli drawing machine
-  A boy in an upcoming rangoli competition wants to show his talent of creating rangoli with a robot
-
 
 # Gathering pertinent information
 ## Introduction to rangoli drawing machine
