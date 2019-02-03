@@ -15,6 +15,7 @@ We have decided to make rangoli drawing machine.Rangoli is an art in which granu
    These stencils are patterns or designs of rangoli shaped in such a way that all you need to do is put the stencil on 
    the ground, where you want your rangoli to be done and just put the colour over over the stencil. These are hollow dots 
    on the stencil which fall down and take the shape of design and rest of the colour remains accumulated on the stencil.
+   ![figure 1](https://i.ytimg.com/vi/4WHnmvTSuGc/maxresdefault.jpg)
   
   
 
