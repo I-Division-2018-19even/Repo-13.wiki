@@ -1,12 +1,13 @@
+
 ## DESIGNERS
 
-  1.Danish
+  1. Danish Malik(957)
 
-  2.Basangouda
+  2. Basangouda
 
-  3.sourab
+  3. Sourav
 
-  4.Darshan patgar(926)
+  4. Darshan patgar(926)
 
 # CLIENTS:Sanjeev kavale(prof.)
 
@@ -26,8 +27,8 @@
 
   |sl.no|Information from lit.survey|Requirements|
   |-----|---------------------------|------------|
-  |1|In order to make robot movable what we can use|By using servo motor we can use do it|
-  |2|If the robot is moving automatically how it can make|By the help of programming|
+  |1|In order to make robot movable what we can use|By using servo motor we can do it|
+  |2|How can a robot make rangoli automatically|By the help of programming|
   |3|The number of colours it should design|3 colours|
 
 1.1 Identify clients objectives
@@ -53,7 +54,10 @@
  
 ### Rank The objectives in order of decreasing value of importance and the list are:
  
- 1.
+ 1. Portable
+ 2. Less time
+ 3. Automatic
+ 4. Design
 
 
 
@@ -67,27 +71,37 @@
 
  ## Problem Definition version 1.1
   
-  **Design a rangoli Drawing machine that keep working for long time.The boy in an upcoming Rangoli competition wants to 
-    show his talent of creating Rangoli with robot.It should be safe and affordable and user freindly.
+  **Design a rangoli Drawing machine that keep working for long time.It should be safe and affordable and user freindly. 
+   It should be used by everyone irrespective of their age. 
   
  ### 1.3 Identify Constraints
   
-   1. Robot should be dimension of 2 feet -2 feet.
+   1. Robot should be dimension of (1.5x1.5x1.5)feet.
    2. The cost must be within 4,000/-
-   3. It should not weight more ,as it should be portable.
+   3. It should not weigh more ,as it should be portable.
+   4. Materials of the machine should be reusable.
 
 ## Problem definition version 1.2
  
- ### Design a rangoli drawing machine that keep for long time.The machine should be automatic and typically works as an 
-  robot.The robot dimension should be 2feet -2 feet.The cost of making should not cross Rs 4,000/-.The weight of robot 
-  should be less,as it should be portable.
+  **Design a rangoli drawing machine that keep for long time.The machine should be automatic and typically works as an 
+  robot.The robot dimension should not be (1.5x1.5x1.5)feet.The cost of making should not cross Rs 4,000/-.The weight of 
+  robot should be less,as it should be portable.The Machine should be made of such materials so that we can use those 
+  materials again whenever we need.
  
  ### 1.4 Establish function
  
   1. The machine should move automatically
   2. It should design anything
-  
-  
+  3. It should design in as less time as possible.
+  4. It should be controlled through bluetooth.
+
+## Problem definition version 1.3
+  ** A boy in an upcoming rangoli competition wants to show his talent of creating rangoli with a robot. Design a rangoli 
+   drawing machine that works automatically for long time. It should be safe and affordable and should be used by
+   everyone. It should not exceed the cost of Rs 4000/- and size of (1.5x1.5x1.5)feet. The weight of the robot should be 
+   such that it should be portable and easy to use. The materials used should be reusable. The machine should be able to 
+   draw any design and use three different colours. It should complete one design of rangoli within 2 minutes.  
+
 
 
 
