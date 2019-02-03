@@ -34,7 +34,8 @@ We have decided to make rangoli drawing machine.Rangoli is an art in which granu
 4. ### Rangoli drawing pen
    This pen helps to draw rangoli as we want.As we write on paper with pen this pen will also help us to design rangoli .
    The powder is put inside the pen and and allow us to design what we want.
-  
+    
+   ![figure 4](https://i.ytimg.com/vi/5OZ3T6e5hBA/maxresdefault.jpg)
    
   
    
