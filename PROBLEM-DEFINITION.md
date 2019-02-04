@@ -3,7 +3,7 @@
 
   1. Danish Malik(957)
 
-  2. Basangouda(938)
+  2. Basangouda(948)
 
   3. Sourabh gogate(969)
 
