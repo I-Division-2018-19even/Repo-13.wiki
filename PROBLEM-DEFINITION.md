@@ -47,17 +47,16 @@
 
  |Objectives|Automatic|less Time|Design|Portable|score|
  |----------|---------|---------|------|--------|-----|
- |Automatic|***|0|1|0|1
+ |Automatic|***|0|0|1|1|
  |Less time|1|***|1|0|2|
- |Design|0|0|***|0|0|
- |Portable|1|1|1|***|3|
+ |Design|1|0|***|1|2|
+ |Portable|0|1|0|***|1|
  
 ### Rank The objectives in order of decreasing value of importance and the list are:
  
- 1. Portable
- 2. Less time
- 3. Automatic
- 4. Design
+ 1. Design and Less time
+ 2. Automatic and portable
+
 
 
 
