@@ -2,7 +2,7 @@
 # Gathering pertinent information
 ## Introduction to rangoli drawing machine
 
-We have decided to make rangoli drawing machine.Rangoli is an art in which granular flour of marble is used to draw a picture and different designs.In India it is a tradition to make rangoli on special occassions.It is good idea to produce a machine that can reduce work and time of people.The final product is designed for houdehold use and is intended to compete against similar existing products.Everybody wants to make beautiful rangoli in front of their house but many are not able to make it either due to scarcity of time or they lack still to make rangoli.
+We have decided to make rangoli drawing machine.Rangoli is an art in which granular flour of marble is used to draw a picture and different designs.In India it is a tradition to make rangoli on special occasions.It is good idea to produce a machine that can reduce work and time of people.The final product is designed for household use and is intended to compete against similar existing products.Everybody wants to make beautiful rangoli in front of their house but many are not able to make it either due to scarcity of time or they lack still to make rangoli.
 
 
 ## EXISTING SOLUTION
@@ -36,7 +36,7 @@ We have decided to make rangoli drawing machine.Rangoli is an art in which granu
   
    
 
-## List of components and subcomponents
+## List of components and sub components
 *  Metal rods
 *  Linear bearing
 *  Allen head
@@ -58,7 +58,7 @@ We have decided to make rangoli drawing machine.Rangoli is an art in which granu
 
 ### OBSERVATION
  * This device is not usually found in local market.
- * This device can be made for special occassions .
+ * This device can be made for special occasions .
  * Nowadays very few people decorate or design in the house with rangoli because of scarcity of time.
  * This device can reduce time of people.
 
