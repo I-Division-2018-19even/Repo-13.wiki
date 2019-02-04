@@ -68,7 +68,7 @@
 
  ## Problem Definition version 1.1
   
-  **Design a rangoli Drawing machine that keep working for long time.It should be safe and affordable and user freindly. 
+  **Design a rangoli Drawing machine that keep working for long time.It should draw accurate design. 
    It should be used by everyone irrespective of their age. 
   
  ### 1.3 Identify Constraints
@@ -80,10 +80,8 @@
 
 ## Problem definition version 1.2
  
-  **Design a rangoli drawing machine that keep for long time.The machine should be automatic and typically works as an 
-  robot.The robot dimension should be  (1.5x1.5x1.5)feet.The cost of making should not cross Rs 4,000/-.The weight of 
-  robot should be about 1.5kg,as it should be portable.The Machine should be made of such materials so that we can use those 
-  materials again whenever we need.
+  **Design a rangoli drawing machine that keep for long time.The machine should draw accurate design. The machine should 
+ be affordable The robot dimension should be  (1.5x1.5x1.5)feet.The cost of making should not cross Rs 4,000/-.The weight of  robot should be about 1.5kg,as it should be portable.The Machine should be made of such materials so that we can use those materials again whenever we need.
  
  ### 1.4 Establish function
  
@@ -94,10 +92,8 @@
 
 ## Problem definition version 1.3
   ** A boy in an upcoming rangoli competition wants to show his talent of creating rangoli with a robot. Design a rangoli 
-    drawing machine that works automatically for long time. It should be safe and affordable and should be used by
-    everyone. It should not exceed the cost of Rs 4000/- and size of (1.5x1.5x1.5)feet. The weight of the robot should be 
-    about 1.5kg such that it should be portable and easy to use. The materials used should be reusable.
-   The machine should  be able to draw any design and use three different colours. It should complete one design of rangoli within 2-3 min.The machine should draw accurate design.
-
+    drawing machine that works automatically for long time. The machine should draw accurate design .It should be safe and affordable and should be used by everyone.The machine should complete design within 2-3 min.The weight of machine should be about 1.5kg,such that it should be portable. It should not exceed the cost of Rs 4000/- and size of (1.5x1.5x1.5)feet. 
+The machine should draw different designs.
+    
 
 
