@@ -41,7 +41,7 @@
   |02|less time|
   |03|design|
   |04|Portable|
-  |05|Accurately|
+  |05|Accurate|
  
 ## 1.2 Priority Among Various Objectives is set Through a Technique called Pair-wise Comparison Chart(PCC)
 
