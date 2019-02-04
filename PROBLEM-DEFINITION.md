@@ -78,7 +78,7 @@
   
    1. Robot should be dimension of (1.5x1.5x1.5)feet.
    2. The cost must be within 4,000/-
-   3. It should not weigh more ,as it should be portable.
+   3. It should be about 3kg ,as it should be portable.
    4. Materials of the machine should be reusable.
 
 ## Problem definition version 1.2
