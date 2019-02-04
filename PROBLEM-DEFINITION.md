@@ -18,7 +18,7 @@
   |2|what should be the cost|4000|constraint|
   |3|what should be the weight of machine|3kg| constraint|
   |4|should it be stable or movable|movable| function|
-  |5|what should be the design of rangoli||any design|function|
+  |5|what should be the design of rangoli|any design|function|
   |6|How much time it should take to put rangoli|within 6-8 min|objective|
   |7|what is the power source|battery|objective|
  
