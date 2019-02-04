@@ -100,7 +100,7 @@
    drawing machine that works automatically for long time. It should be safe and affordable and should be used by
    everyone. It should not exceed the cost of Rs 4000/- and size of (1.5x1.5x1.5)feet. The weight of the robot should be 
    such that it should be portable and easy to use. The materials used should be reusable. The machine should be able to 
-   draw any design and use three different colours. It should complete one design of rangoli within 2 minutes.  
+   draw any design and use three different colours. It should complete one design of rangoli within 6-8 minutes.  
 
 
 
