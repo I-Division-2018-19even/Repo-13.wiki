@@ -3,9 +3,9 @@
 
   1. Danish Malik(957)
 
-  2. Basangouda
+  2. Basangouda(938)
 
-  3. Sourav
+  3. Sourabh gogate(969)
 
   4. Darshan patgar(926)
 
@@ -20,7 +20,7 @@
   |4|Is it should be stable or movable|Establish function|
   |5|what design should be rangoli|Establish function|
   |6|How much time it should take to put rangoli|Establish objective|
-  |7|what are the materials required to make mmachine|Establish objective|
+  |7|what are the materials required to make machine|Establish objective|
  
 
 # Some of the information from Lit.survey
