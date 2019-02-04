@@ -94,11 +94,11 @@
 
 ## Problem definition version 1.3
   ** A boy in an upcoming rangoli competition wants to show his talent of creating rangoli with a robot. Design a rangoli 
-   drawing machine that works automatically for long time. It should be safe and affordable and should be used by
-   everyone. It should not exceed the cost of Rs 4000/- and size of (1.5x1.5x1.5)feet. The weight of the robot should be 
-   about 1.5kg such that it should be portable and easy to use. The materials used should be reusable. The machine should 
- be able to draw any design and use three different colours. It should complete one design of rangoli within 2-3minutes**.  
-
+    drawing machine that works automatically for long time. It should be safe and affordable and should be used by
+    everyone. It should not exceed the cost of Rs 4000/- and size of (1.5x1.5x1.5)feet. The weight of the robot should be 
+ about 1.5kg such that it should be portable and easy to use. The materials used should be reusable. The machine should  
+ be able to draw any design and use three different colours. It should complete one design of rangoli within 2-3minutes.  
+ The machine should draw accurate design.
 
 
 
