@@ -91,9 +91,9 @@
  ### 1.4 Establish function
  
   1. The machine should move automatically
-  2. It should design anything
+  2. It should be able to design rangoli in any shape possible.
   3. It should design in as less time as possible.
-  4. It should be controlled through bluetooth.
+  
 
 ## Problem definition version 1.3
   ** A boy in an upcoming rangoli competition wants to show his talent of creating rangoli with a robot. Design a rangoli 
