@@ -49,7 +49,7 @@
  |----------|---------|---------|------|--------|-----|
  |Automatic|***|0|1|0|1
  |Less time|1|***|1|0|2|
- |Design||0|***|0|0|
+ |Design|0|0|***|0|0|
  |Portable|1|1|1|***|3|
  
 ### Rank The objectives in order of decreasing value of importance and the list are:
