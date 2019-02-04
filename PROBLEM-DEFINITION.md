@@ -74,9 +74,8 @@
  ### 1.3 Identify Constraints
   
    1. Robot should be dimension of (1.5x1.5x1.5)feet.
-   2. The cost must be within 4,000/-
-   3. It should be about 1.5kg ,as it should be portable.
-   4. Materials of the machine should be reusable.
+   2. It should be about 1.5kg ,as it should be portable.
+   3. Materials of the machine should be reusable.
 
 ## Problem definition version 1.2
  
