@@ -84,7 +84,7 @@
 ## Problem definition version 1.2
  
   **Design a rangoli drawing machine that keep for long time.The machine should be automatic and typically works as an 
-  robot.The robot dimension should not be (1.5x1.5x1.5)feet.The cost of making should not cross Rs 4,000/-.The weight of 
+  robot.The robot dimension should be  (1.5x1.5x1.5)feet.The cost of making should not cross Rs 4,000/-.The weight of 
   robot should be less,as it should be portable.The Machine should be made of such materials so that we can use those 
   materials again whenever we need.
  
