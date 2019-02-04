@@ -15,7 +15,7 @@
   |sl.no|Question such as|Answer|type of question|
   |-----|----------------|------|----------------|
   |1|what should be the size of machine|1.5x1.5x1.5|constraint|
-  |2|what should be the cost|Rs.4000/-|constraint|
+  |2|what should be the cost|Rs. 4000/-|constraint|
   |3|what should be the weight of machine|3kg| constraint|
   |4|should it be stable or movable|movable| function|
   |5|what should be the design of rangoli|any design|function|
