@@ -12,15 +12,15 @@
 # CLIENTS:Sanjeev kavale(prof.)
 
 
-  |sl.no|Question such as|This questions help the designer to|
-  |-----|----------------|-----------------------------------|
-  |1|what should be the size of machine|Identify constraint|
-  |2|what should be the cost|Identify constraint|
-  |3|what should be the weight of machine|Identify constraints|
-  |4|should it be stable or movable|Establish function|
-  |5|what should be the design of rangoli|Establish function|
-  |6|How much time it should take to put rangoli|Establish objective|
-  |7|what are the materials required to make machine|Establish objective|
+  |sl.no|Question such as|Answer|type of question|
+  |-----|----------------|------|----------------|
+  |1|what should be the size of machine|1.5x1.5x1.5|constraint|
+  |2|what should be the cost|4000|constraint|
+  |3|what should be the weight of machine|3kg| constraint|
+  |4|should it be stable or movable|movable| function|
+  |5|what should be the design of rangoli||any design|function|
+  |6|How much time it should take to put rangoli|within 6-8 min|objective|
+  |7|what is the power source|battery|objective|
  
 
 # Some of the information from Lit.survey
