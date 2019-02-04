@@ -87,10 +87,10 @@
  
  ### 1.4 Establish function
  
-  1.It should store the rangoli powder
-  2.It should be able to draw the rangoli design which contain multiple colours
-  3.After the completion of drawing it should be indicated through beep sound
-  4.
+ 1. It should store the rangoli powder
+ 2. It should be able to draw the rangoli design which contain multiple colours
+ 3. After the completion of drawing it should be indicated through beep sound
+ 4. it should be able to draw different kind of designs
 
 ## Problem definition version 1.3
   ** A boy in an upcoming rangoli competition wants to show his talent of creating rangoli with a robot. Design a rangoli 
