@@ -46,14 +46,14 @@ We have decided to make rangoli drawing machine.Rangoli is an art in which granu
 *  wooden planks
     
 
-|Sl.No.|Components parts used mechanical|Components parts used electrial|Mechanisms/working|Links|
-|---|---|-----|-----|-----|
-|1|servo motor|arduino|moving nozzle|1|
-|2|stepper motor|****|moving robot|2|
-|3||wires/jumping wires|for connection|1|
-|4||IR sensor|to prevent bot from from colliding with obstacles|1|
-|5||potentiometer|to control speed of bot|1|
-|6|wooden planks||for mechanical support|1|
+|Sl.No.|Components parts used mechanical|Components parts used electrial|Mechanisms/working|
+|---|---|-----|-----|
+|1|servo motor|arduino|moving nozzle|
+|2|stepper motor|****|moving robot|
+|3||wires/jumping wires|for connection|
+|4||IR sensor|to prevent bot from from colliding with obstacles|
+|5||potentiometer|to control speed of bot|
+|6|wooden planks||for mechanical support|
 
 
 ### OBSERVATION
