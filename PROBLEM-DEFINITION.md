@@ -18,7 +18,7 @@
   |2|what should be the cost|Identify constraint|
   |3|what should be the weight of machine|Identify constraints|
   |4|Is it should be stable or movable|Establish function|
-  |5|what design should be rangoli|Establish function|
+  |5|what should be the design of rangoli|Establish function|
   |6|How much time it should take to put rangoli|Establish objective|
   |7|what are the materials required to make machine|Establish objective|
  
