@@ -17,7 +17,7 @@
 |User|System|
 |----|------|
 |User gives signal to change direction|System moves according to given signal|
-### Designing
+### 3. Designing
 |User|System|
 |----|------|
 |User give instruction to draw particular design|System draws according to user instruction|
