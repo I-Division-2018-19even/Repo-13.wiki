@@ -6,4 +6,20 @@
 |Program|Movement & designing|
 ## Black Box
 
-https://user-images.githubusercontent.com/46937478/52529386-e077f880-2d16-11e9-9332-cbbad9d93414.png
+![black box](https://user-images.githubusercontent.com/46937478/52529386-e077f880-2d16-11e9-9332-cbbad9d93414.png)
+#  User Interaction system behaviour
+### 1. Switch on/off
+|User|System|
+|----|------|
+|Switch on|Energy flows|
+|Switch off|Machine stops working|
+### 2. Movement
+|User|System|
+|----|------|
+|User gives signal to change direction|System moves according to given signal|
+### Designing
+|User|System|
+|----|------|
+|User give instruction to draw particular design|System draws according to user instruction|
+|User instruct to stop design|System stops designing|
+|user instruct to store design in the system|System stores the design|
