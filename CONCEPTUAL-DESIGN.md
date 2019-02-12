@@ -11,14 +11,12 @@
 
 
 ## Main function of a system
+
+  1.It should store the rangoli powder
+  2.It should be able to draw different design
+  3.After the completeion of drawing it should be indicated with beep sound
+  4.If the storage is empty it should indicate through beep sound
  
- 
-
-
-
-
-
-
 #  User Interaction system behaviour
 ### 1. Switch on/off
 |User|System|
