@@ -16,7 +16,9 @@
   2.It should be able to draw different design
   3.After the completeion of drawing it should be indicated with beep sound
   4.If the storage is empty it should indicate through beep sound
- 
+
+ ## Function tree![function tree](https://user-images.githubusercontent.com/46937478/52657230-336fcc80-2f1e-11e9-86df-9037498c4dbc.png)
+
 #  User Interaction system behaviour
 ### 1. Switch on/off
 |User|System|
