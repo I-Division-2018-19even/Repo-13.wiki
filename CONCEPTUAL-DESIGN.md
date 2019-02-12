@@ -53,3 +53,8 @@ DESIGNS
 1.XY PLOTTER
  
   ![XY PLOTTER](https://user-images.githubusercontent.com/46933205/52658887-28b73680-2f22-11e9-89cc-06a31ae0e070.jpg)
+
+
+2. BELT MOVER
+
+  ![FIG 2](https://user-images.githubusercontent.com/46933205/52659111-9b281680-2f22-11e9-889c-e7c1fea41243.jpg)
