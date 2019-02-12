@@ -62,3 +62,8 @@ DESIGNS
 3.
 
  ![FIG 3](https://user-images.githubusercontent.com/46933205/52659279-f3f7af00-2f22-11e9-9e82-9634df56a5ca.jpg)
+
+
+4.MOVING ROBOT
+
+ ![FIG 4](https://user-images.githubusercontent.com/46933205/52659442-489b2a00-2f23-11e9-8594-0b70fd66c5bd.jpg)
