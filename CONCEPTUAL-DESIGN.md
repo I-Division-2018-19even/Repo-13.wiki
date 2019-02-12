@@ -58,3 +58,7 @@ DESIGNS
 2. BELT MOVER
 
   ![FIG 2](https://user-images.githubusercontent.com/46933205/52659111-9b281680-2f22-11e9-889c-e7c1fea41243.jpg)
+
+3.
+
+ ![FIG 3](https://user-images.githubusercontent.com/46933205/52659279-f3f7af00-2f22-11e9-9e82-9634df56a5ca.jpg)
