@@ -47,3 +47,7 @@
 |3|Accepting signal|bluetooth|remote controller|Wi-fi|
 |4|Indication to start|light|sound|vibration|
 
+
+DESIGNS
+
+
