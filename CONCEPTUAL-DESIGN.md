@@ -40,7 +40,7 @@
 
 ## Morphological chart
  
-|--|---|Mean 1|Mean 2|Mean 3|
+|S.no|functions|Mean 1|Mean 2|Mean 3|
 |--|---|------|------|------|
 |1|Moving|Belt|Wheel|Slider|
 |2|Storage|Nozzle|cuboidal|cylindrical|
