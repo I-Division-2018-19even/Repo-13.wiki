@@ -23,3 +23,14 @@
 |User give instruction to draw particular design|System draws according to user instruction|
 |User instruct to stop design|System stops designing|
 |user instruct to store design in the system|System stores the design|
+
+
+## Morphological chart
+ 
+|--|---|Mean 1|Mean 2|Mean 3|
+|--|---|------|------|------|
+|1|Moving|Belt|Wheel|Slider|
+|2|Storage|Nozzle|cuboidal|cylindrical|
+|3|Accepting signal|bluetooth|remote controller||
+|4|Indication to start|light|sound|vibration|
+
