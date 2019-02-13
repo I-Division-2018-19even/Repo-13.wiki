@@ -18,7 +18,7 @@
   4. If the storage is empty it should indicate through beep sound.
 
  ## Function tree 
-![function](https://user-images.githubusercontent.com/46937478/52683991-a9018a00-2f6a-11e9-9dc6-80f8e1e35793.PNG)
+![ft](https://user-images.githubusercontent.com/46937478/52685436-b3725280-2f6f-11e9-94ec-aa4cc2509de0.PNG)
 
 #  User Interaction system behaviour
 ### 1. Switch on/off
