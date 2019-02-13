@@ -17,7 +17,8 @@
   3. After the completeion of drawing it should be indicated with beep sound.
   4. If the storage is empty it should indicate through beep sound.
 
- ## Function tree![function tree](https://user-images.githubusercontent.com/46937478/52657230-336fcc80-2f1e-11e9-86df-9037498c4dbc.png)
+ ## Function tree 
+![function](https://user-images.githubusercontent.com/46937478/52683991-a9018a00-2f6a-11e9-9dc6-80f8e1e35793.PNG)
 
 #  User Interaction system behaviour
 ### 1. Switch on/off
