@@ -36,7 +36,7 @@
 |User instruct to stop design|System stops designing|
 |user instruct to store design in the system|System stores the design|
 ## glass box
-![Glass box](https://user-images.githubusercontent.com/46937478/52634480-58981700-2eed-11e9-96a0-310ce323554d.png)
+![glass](https://user-images.githubusercontent.com/46937478/52683726-bcf8bc00-2f69-11e9-9c6e-930a04ed7c34.png)
 
 ## Morphological chart
  
