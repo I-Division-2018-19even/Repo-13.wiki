@@ -64,7 +64,7 @@ DESIGNS
  ![FIG 3](https://user-images.githubusercontent.com/46933205/52659279-f3f7af00-2f22-11e9-9e82-9634df56a5ca.jpg)
 
 
-4.MOVING ROBOT
+4.rocker mechanism
 
  ![fig 4](https://user-images.githubusercontent.com/46933205/52683784-fa5d4980-2f69-11e9-8f29-1b06f8725561.jpg)
 
