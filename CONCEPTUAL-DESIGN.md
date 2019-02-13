@@ -66,8 +66,4 @@ DESIGNS
 
 4.MOVING ROBOT
 
- ![FIG 4](https://user-images.githubusercontent.com/46933205/52659442-489b2a00-2f23-11e9-8594-0b70fd66c5bd.jpg)
-  
- SIDE VIEW
  
-  ![FIG 5](https://user-images.githubusercontent.com/46933205/52659457-50f36500-2f23-11e9-847c-bd46db7d7efb.jpg)
