@@ -75,5 +75,5 @@ BEST DESIGN-4
 |Data interaction|1|0|1|
 |Material interaction|0|0|0|
 |spatial interaction|0|1|0|
-  
+# GLASS BOX CLUSTERING  
  
