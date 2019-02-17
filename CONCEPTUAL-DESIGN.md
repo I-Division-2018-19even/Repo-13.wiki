@@ -51,12 +51,13 @@
 
 DESIGNS
 
-1. SLIDER MACHINE
+1.DESIGN 1
  
   ![XY PLOTTER](https://user-images.githubusercontent.com/46933205/52658887-28b73680-2f22-11e9-89cc-06a31ae0e070.jpg)
 
 
-2. BELT MOVER
+2. DESIGN 2
+
 
  
 
