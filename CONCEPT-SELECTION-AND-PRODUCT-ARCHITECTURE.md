@@ -13,7 +13,7 @@
 # PUGH Chart
 |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Accuracy|9|++|Datum|-|+|
+|Accuracy|9||||+|
 |Affordability|7|0|Datum|-|--|
 |Time|6|--|Datum|-|---|
 |Portability|5|+|Datum|+|-|
