@@ -13,11 +13,11 @@
 # PUGH Chart
 |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Accuracy|9|-|Datum|--|+|
-|Affordability|7|-|Datum|--|---|
+|Accuracy|9|++|Datum|-|+|
+|Affordability|7|0|Datum|-|--|
 |Time|6|--|Datum|-|---|
 |Portability|5|+|Datum|+|-|
-|+ Score||5|0|5|9|
-|- score||28|0|38|44|
-|Total|27|-23|0|-33|-35|
+|+ Score||23|0|5|9|
+|- score||12|0|22|37|
+|Total|27|11|0|-7|-28|
 
