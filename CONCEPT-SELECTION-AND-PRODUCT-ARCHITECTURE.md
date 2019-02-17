@@ -38,3 +38,42 @@ BEST DESIGN-4
 ||affordability|14|the cost of production is less to compare to other machine and we dont need any external case for it|
 ||time|12|As it is moving continously the time taken is less compared to other machine|
 ||portability|10|As it is made up of less weight devices we can easily port the machine|
+
+## identify subsystems
+1. input system
+2. storage system
+3. execution system
+4. notification system 
+### sub system 1
+| |sub system 2|sub system 3|sub system 4|
+|-|------------|------------|------------|
+|Energy interaction|0|1|1|
+|Data interaction|0|1|1|
+|Material interaction|1|0|0|
+|spatial interaction||||
+
+### sub system 2
+| |sub system 1|sub system 3|sub system 4|
+|-|------------|------------|------------|
+|Energy interaction|0|0|0|
+|Data interaction|0|0|0|
+|Material interaction|1|1|0|
+|spatial interaction||||
+
+### sub system 3
+| |sub system 1|sub system 2|sub system 4|
+|-|------------|------------|------------|
+|Energy interaction|1|0|1|
+|Data interaction|1|0|1|
+|Material interaction|0|1|0|
+|spatial interaction||||
+ 
+### sub system 4
+| |sub system 1|sub system 2|sub system 3|
+|-|------------|------------|------------|
+|Energy interaction|1|0|1|
+|Data interaction|1|0|1|
+|Material interaction|0|0|0|
+|spatial interaction||||
+  
+ 
