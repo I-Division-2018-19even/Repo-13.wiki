@@ -66,6 +66,4 @@ DESIGNS
 
 4.rocker mechanism
 
- ![fig 4](https://user-images.githubusercontent.com/46933205/52683784-fa5d4980-2f69-11e9-8f29-1b06f8725561.jpg)
-
  
