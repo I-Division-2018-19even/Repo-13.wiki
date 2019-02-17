@@ -58,7 +58,7 @@ DESIGNS
 
 2. DESIGN 2
 
-
+![DESIGN 2](https://user-images.githubusercontent.com/46933205/52914075-ff175a00-32e9-11e9-9792-41369f3ccb08.jpg)
  
 
 3.SPUR GEAR CONCEPT
