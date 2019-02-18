@@ -79,3 +79,11 @@ BEST DESIGN-4
 # GLASS BOX CLUSTERING  
 ![Glass box clustering](https://user-images.githubusercontent.com/46937478/52914995-bb761d80-32f4-11e9-862a-a68e63b5f6bc.PNG)
 # FUNCTIONAL TREE VS COMPONENT HIERARCHY
+|S. no.|Function|Components|
+|------|--------|----------|
+|1|Energy input|Power supply|
+|2|Storage unit|Container|
+|3|Command to draw rangoli|Arduino|
+|4|Movement|Stepper motor/DC motor|
+|5|Controlling the nozzle|Servo motor|
+|6|Notification|Buzzer/LED light|
