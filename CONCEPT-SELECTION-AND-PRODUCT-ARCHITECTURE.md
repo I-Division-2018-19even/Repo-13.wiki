@@ -41,8 +41,9 @@ BEST DESIGN-4
 ||portability|10|As it is made up of less weight devices we can easily port the machine|
 
 # Identify subsystems
-|1|control unit|Darshan ,Basanagouda|
-|-|------------|--------------------|
+|*|subsystems| responsible|
+|-|----------|------------|
+|1|controlling unit|Darshan,basanagouda|
 |2|storing and dropping unit|saurabh|
 |3|moving or sliding|Danish|
 
