@@ -41,41 +41,38 @@ BEST DESIGN-4
 ||portability|10|As it is made up of less weight devices we can easily port the machine|
 
 # Identify subsystems
-1. Input system
-2. Storage system
-3. Execution system
-4. Notification system 
+|1|control unit|Darshan ,Basanagouda|
+|-|------------|--------------------|
+|2|storing and dropping unit|saurabh|
+|3|moving or sliding|Danish|
+
+
+
 ### sub system 1
-| |sub system 2|sub system 3|sub system 4|
-|-|------------|------------|------------|
-|Energy interaction|0|1|1|
-|Data interaction|0|1|1|
-|Material interaction|1|0|0|
-|spatial interaction|1|0|0|
+| |sub system 2|sub system 3|
+|-|------------|------------|
+|Energy interaction|1|1|
+|Data interaction|1|1|
+|Material interaction|1|0|
+|spatial interaction|1|0|
 
 ### sub system 2
-| |sub system 1|sub system 3|sub system 4|
-|-|------------|------------|------------|
-|Energy interaction|0|0|0|
-|Data interaction|0|0|0|
-|Material interaction|1|1|0|
-|spatial interaction|1|0|1|
+| |sub system 1|sub system 3|
+|-|------------|------------|
+|Energy interaction|1|1|
+|Data interaction|1|1|
+|Material interaction|1|0|
+|spatial interaction|1|1|
 
 ### sub system 3
-| |sub system 1|sub system 2|sub system 4|
-|-|------------|------------|------------|
-|Energy interaction|1|0|1|
-|Data interaction|1|0|1|
-|Material interaction|0|1|0|
-|spatial interaction|0|0|0|
+| |sub system 1|sub system 2|
+|-|------------|------------|
+|Energy interaction|1|1|
+|Data interaction|1|1|
+|Material interaction|0|1|
+|spatial interaction|0|1|
  
-### sub system 4
-| |sub system 1|sub system 2|sub system 3|
-|-|------------|------------|------------|
-|Energy interaction|1|0|1|
-|Data interaction|1|0|1|
-|Material interaction|0|0|0|
-|spatial interaction|0|1|0|
+
 # GLASS BOX CLUSTERING  
 ![Glass box clustering](https://user-images.githubusercontent.com/46937478/52914995-bb761d80-32f4-11e9-862a-a68e63b5f6bc.PNG)
 # FUNCTIONAL TREE VS COMPONENT HIERARCHY
