@@ -16,8 +16,7 @@
 |nut and bolt|off the shelf|aluminium|-|
 
 ## Interaction aspect details
-|Interaction|subsystem 3|
-|-----------|-----------|
+|---------|
 |energy interaction|1|
 |data interaction|1|
 |material interaction|1|
