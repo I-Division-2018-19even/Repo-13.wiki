@@ -3,3 +3,4 @@
 # Flow Chart
 ![flow chart](https://user-images.githubusercontent.com/46937478/57190135-c8d69780-6f34-11e9-92a6-fabe968897f5.PNG)
 # Bill Of Mterials
+![BOM](https://user-images.githubusercontent.com/46937478/57190256-025bd280-6f36-11e9-9a40-332850373058.PNG)
