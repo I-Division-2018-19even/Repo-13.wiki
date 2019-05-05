@@ -16,7 +16,8 @@
 |nut and bolt|off the shelf|aluminium|-|
 
 ## Interaction aspect details
-|---------|
+|Interaction|sub system|
+|---------|----|
 |energy interaction|1|
 |data interaction|1|
 |material interaction|1|
