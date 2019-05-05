@@ -4,6 +4,8 @@
 ![](https://user-images.githubusercontent.com/46937478/57191065-00e2d800-6f3f-11e9-89ba-d462c172ab7d.PNG)
 # Bill Of Materials
 ![bomfinal](https://user-images.githubusercontent.com/46937478/57191185-405df400-6f40-11e9-8f34-50fcaa89cf2b.PNG)
+# 3D Model
+![3d](https://user-images.githubusercontent.com/46937478/57190824-71d4c080-6f3c-11e9-9e83-ea74938a5d18.PNG)
 
 
  
