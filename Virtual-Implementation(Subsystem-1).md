@@ -1,5 +1,5 @@
 # Circuit diagram
-https://user-images.githubusercontent.com/46937478/57190591-5caa6280-6f39-11e9-8b8b-695d4e4e5bbb.PNG
+![sero ckt](https://user-images.githubusercontent.com/46937478/57190591-5caa6280-6f39-11e9-8b8b-695d4e4e5bbb.PNG)
 # Flow Chart
 ![flow chart](https://user-images.githubusercontent.com/46937478/57190135-c8d69780-6f34-11e9-92a6-fabe968897f5.PNG)
 # Bill Of Mterials
