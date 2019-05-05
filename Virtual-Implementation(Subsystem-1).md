@@ -5,3 +5,4 @@
 # Bill Of Mterials
 ![BOM](https://user-images.githubusercontent.com/46937478/57190256-025bd280-6f36-11e9-9a40-332850373058.PNG)
 # 3D Model
+![3d](https://user-images.githubusercontent.com/46937478/57190527-c118f200-6f38-11e9-8af4-7d5175ec2d3c.PNG)
