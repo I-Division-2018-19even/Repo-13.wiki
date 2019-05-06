@@ -23,5 +23,70 @@
 |material interaction|1|
 |spatial interaction|1|
 
+
+# Program
+
+#include <Servo.h>
+#define CW 6 
+#define CCW 7 
+#define aCW 8 
+#define aCCW 9
+Servo myservo;  
+
+int pos = 0;    
+void setup() {
+
+pinMode(CW, OUTPUT); 
+pinMode(CCW, OUTPUT); 
+pinMode(aCW, OUTPUT); 
+pinMode(aCCW, OUTPUT); 
+pinMode(2, OUTPUT);
+pinMode(3, OUTPUT);
+pinMode(4, OUTPUT);
+pinMode(5, OUTPUT);
+  myservo.attach(10); 
+}
+
+void loop() {{ 
+
+   for (pos = 0; pos <= 120; pos += 1) { 
+    myservo.write(pos);              
+   delay(15);                       
+  }
+ 
+digitalWrite(CW,HIGH);
+digitalWrite(aCW,HIGH); 
+delay(10000); 
+
+digitalWrite(CW, LOW); 
+digitalWrite(aCW, LOW);
+ { 
+  }
+
+ for(int i=0;i<1000;i++){
+  digitalWrite(2, HIGH);
+  digitalWrite(3, LOW);
+  digitalWrite(4, LOW);
+  digitalWrite(5, LOW);
+  delay(2);
+  digitalWrite(2, LOW);
+  digitalWrite(3, LOW);
+  digitalWrite(4, LOW);
+  digitalWrite(5, HIGH);
+  delay(2);
+  digitalWrite(2, LOW);
+  digitalWrite(3, LOW);
+  digitalWrite(4, HIGH);
+  digitalWrite(5, LOW);
+  delay(2);
+  digitalWrite(2, LOW);
+  digitalWrite(3, HIGH);
+  digitalWrite(4, LOW);
+  digitalWrite(5,LOW);
+  delay(2);
+}exit (0);
+}
+exit(0);}
+
 # Built Subsystem
 ![](https://user-images.githubusercontent.com/46937478/57206523-fe868980-6fe3-11e9-809a-42908b3030cc.jpg)
