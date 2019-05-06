@@ -20,14 +20,14 @@
   |4|should it be stable or movable|movable| function|
   |5|what should be the design of rangoli|any design|function|
   |6|How much time it should take to put rangoli|within 2-3 min|objective|
-  |7|what is the power source|battery|objective|
+  |7|what is the power source|12v adapter|objective|
  
 
 # Some of the information from Lit.survey
 
   |sl.no|Information from lit.survey|Requirements|
   |-----|---------------------------|------------|
-  |1|In order to make robot movable what we can use|By using servo motor we can do it|
+  |1|In order to make robot movable what we can use|By using dc motor we can do it|
   |2|How can a robot make rangoli automatically|By the help of programming|
   |3|The number of colours it should design|3 colours|
 
@@ -86,7 +86,7 @@
  
  1. It should store the rangoli powder
  2. It should be able to draw the rangoli design which contain multiple colours
- 3. After the completion of drawing it should be indicated through beep sound
+ 3. After the completion of drawing it should stop further movement
  4. it should be able to draw different kind of designs
 
 ## Problem definition version 1.3
