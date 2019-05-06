@@ -84,4 +84,3 @@ BEST DESIGN-4
 |3|Command to draw rangoli|Arduino|
 |4|Movement|Stepper motor/DC motor|
 |5|Controlling the nozzle|Servo motor|
-|6|Notification|Buzzer/LED light|
