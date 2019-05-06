@@ -14,8 +14,7 @@
 
   1. It should store the rangoli powder.
   2. It should be able to draw different design.
-  3. After the completeion of drawing it should be indicated with beep sound.
-  4. If the storage is empty it should indicate through beep sound.
+  3. It should move continuously for 3 hours
 
  ## Function tree 
 ![ft](https://user-images.githubusercontent.com/46937478/52685436-b3725280-2f6f-11e9-94ec-aa4cc2509de0.PNG)
