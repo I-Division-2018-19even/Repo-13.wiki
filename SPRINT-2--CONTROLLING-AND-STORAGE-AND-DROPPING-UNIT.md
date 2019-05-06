@@ -13,3 +13,10 @@
 |Normal wires|off the shelf|-|-|
 |Arduino cable|off the shelf|-|-|
 |hulk connector|off the shelf|-|-|
+## Interaction aspect details
+|Interaction|sub system|
+|---------|-------|
+|energy interaction|1|
+|data interaction|1|
+|material interaction|1|
+|spatial interaction|1|
